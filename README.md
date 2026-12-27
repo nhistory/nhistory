@@ -87,7 +87,7 @@ I am very detail-oriented; it's a trait I nurtured during my last career, which 
 ➡️ [more blog posts...](https://nhistory.github.io/DevBlog/)
 -->
 
-[website]: https://nhistory.github.io/DevBlog/
+[website]: https://sehwanlee.dev/
 [twitter]: https://twitter.com/SehwanDev
 [instagram]: https://www.instagram.com/sehwaann/
 [linkedin]: https://www.linkedin.com/in/sehwann/
