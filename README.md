@@ -6,6 +6,8 @@
 
 ## I am a Full Stack Developer. !!
 
+Blog: https://sehwanlee.dev/
+
 <!-- - 🔭 I just launched my first course: [Become A VS Code SuperHero!][course]! -->
 
 - 🌱 I’m 5+ years of experienced Fullstack developer. 🤣
